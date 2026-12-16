@@ -1,0 +1,103 @@
+{
+  "design_notes": [
+    {
+      "id": "FO01",
+      "name": "Interval · 间隙",
+      "tags": [
+        "封面",
+        "负空间",
+        "字距",
+        "cover",
+        "spacing",
+        "negative space"
+      ],
+      "observation": "A narrow opening in FORM gives a single point a place to land. 一个红点嵌在词的中缝里。",
+      "suggested_use": "Widen a meaningful break until the subject can enter it. 让画面中的一个细节落在标题的停顿处。",
+      "test": "Read at 160 px. If the word splits, reduce the gap. 缩小后还能一口气读完吗？",
+      "preview": "plates/interval.svg",
+      "sha256": "7cfb21aa55fdbe3040ad71319161793797f0e62e82654334c7bd0227bd7d6438"
+    }
+  ],
+  "colors": [
+    {
+      "id": "FO02",
+      "name": "Afterimage · 暮色",
+      "tags": [
+        "dusk",
+        "value",
+        "twilight",
+        "夜色",
+        "明度",
+        "冷暖"
+      ],
+      "observation": "A dark ring isolates a pale core from five values. 深色外圈让浅色内核从背景中浮现。",
+      "suggested_use": "Reserve the palest value for one focal detail. 只让一处细节占用最亮的色阶。",
+      "test": "Turn off saturation and recheck the focal point. 去色后视线先落在哪里？",
+      "stops": [
+        {
+          "percent": 0,
+          "hex": "#122143"
+        },
+        {
+          "percent": 25,
+          "hex": "#263B66"
+        },
+        {
+          "percent": 50,
+          "hex": "#677EA0"
+        },
+        {
+          "percent": 75,
+          "hex": "#DEA67F"
+        },
+        {
+          "percent": 100,
+          "hex": "#F8EBCE"
+        }
+      ],
+      "preview": "plates/afterimage.svg",
+      "sha256": "bdac06eece4796e6240313a7fa6320c6b2b21205637609a9109e7f271e0e06d0"
+    }
+  ],
+  "fonts": [
+    {
+      "id": "FO03",
+      "name": "Two baselines · 双基线",
+      "tags": [
+        "mixed type",
+        "baseline",
+        "CJK",
+        "typography",
+        "双语",
+        "中西混排",
+        "基线"
+      ],
+      "observation": "Two short Latin lines sit just inside the visible edges of 日. 两行西文的可见轮廓略低于汉字的总高度。",
+      "suggested_use": "Compare the optical area of the glyphs before equalizing boxes. 对齐前先看字面与字腔。",
+      "test": "Check a dense and a sparse character with the actual font. 换成一疏一密两个汉字，重新看重心。",
+      "preview": "plates/two-baselines.svg",
+      "sha256": "f2e164fc875414079ffd7481ca27234f832a4e3b5f12a590cc149f7d61f33e3b"
+    }
+  ],
+  "motion": [
+    {
+      "id": "FO04",
+      "name": "Return · 重访",
+      "tags": [
+        "film",
+        "motion",
+        "sequence",
+        "repeat",
+        "影像",
+        "时间",
+        "重复",
+        "动效"
+      ],
+      "observation": "The horizon and center stay fixed while a disk changes value. 地平线与圆心静止，圆的明度发生变化。",
+      "suggested_use": "Revisit a locked composition and change one material or absence. 让同一机位中的一处变化承担时间感。",
+      "test": "Remove the timestamps. Can a viewer still tell what changed? 拿掉时间码还能察觉先后吗？",
+      "preview": "plates/return.svg",
+      "sha256": "299e2ecb1570e332fda4ca42394389bed5ca7b558fdc4401f11f1d58bf8a0581"
+    }
+  ]
+}

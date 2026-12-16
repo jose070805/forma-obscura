@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 565" width="900" height="565" role="img">
+<title>Two baselines · 双基线</title>
+<rect width="100%" height="100%" fill="#F3EFE5"/>
+<text x="36" y="44" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="start">FO   /   03</text>
+<text x="864" y="44" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="end">TWO BASELINES</text>
+<path d="M36 65 L864 65" stroke="#191B1B" stroke-width="1"/>
+<path d="M36 495 L864 495" stroke="#191B1B" stroke-width="1"/>
+<text x="36" y="529" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="13" letter-spacing="1" text-anchor="start">FORMA OBSCURA</text>
+<text x="864" y="529" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="13" letter-spacing="1" text-anchor="end">STUDY    03    /    04</text>
+<path fill="#223B89" fill-rule="evenodd" d="M133 141H377V397H133Z M161 167V256H349V167Z M161 282V371H349V282Z"/>
+<g transform="translate(434 153) scale(1.06)" fill="#191B1B" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H63V18H21V43H57V61H21V100H0Z"/><path transform="translate(68 0)" d="M40 -1C65 -1 80 16 80 47V53C80 84 65 101 40 101S0 84 0 53V47C0 16 15 -1 40 -1ZM40 17C27 17 22 28 22 47V53C22 72 27 83 40 83S58 72 58 53V47C58 28 53 17 40 17Z"/></g>
+<g transform="translate(434 279) scale(1.06)" fill="#191B1B" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H37Q72 0 72 32Q72 54 54 61L75 100H51L33 65H21V100H0ZM21 18V47H35Q50 47 50 32Q50 18 35 18Z"/><path transform="translate(79 0)" d="M0 0H29L49 67L69 0H98V100H78V36L58 100H40L20 36V100H0Z"/></g>
+<path d="M83 141 L816 141" stroke="#F34724" stroke-width="1"/>
+<path d="M83 397 L816 397" stroke="#F34724" stroke-width="1"/>
+<path d="M413 153 L816 153" stroke="#F34724" stroke-width="1"/>
+<path d="M413 385 L816 385" stroke="#F34724" stroke-width="1"/>
+<text x="810" y="193" fill="#F34724" font-family="Consolas, Liberation Mono, monospace" font-size="14" letter-spacing="1" text-anchor="end">01</text>
+<text x="810" y="364" fill="#F34724" font-family="Consolas, Liberation Mono, monospace" font-size="14" letter-spacing="1" text-anchor="end">02</text>
+<text x="133" y="445" fill="#223B89" font-family="Consolas, Liberation Mono, monospace" font-size="14" letter-spacing="1" text-anchor="start">OPTICAL EDGE</text>
+<text x="434" y="445" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="14" letter-spacing="1" text-anchor="start">CAP HEIGHT</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 565" width="900" height="565" role="img">
+<title>Interval · 间隙</title>
+<rect width="100%" height="100%" fill="#F3EFE5"/>
+<text x="36" y="44" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="start">FO   /   01</text>
+<text x="864" y="44" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="end">INTERVAL</text>
+<path d="M36 65 L864 65" stroke="#191B1B" stroke-width="1"/>
+<path d="M36 495 L864 495" stroke="#191B1B" stroke-width="1"/>
+<text x="36" y="529" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="13" letter-spacing="1" text-anchor="start">FORMA OBSCURA</text>
+<text x="864" y="529" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="13" letter-spacing="1" text-anchor="end">STUDY    01    /    04</text>
+<g transform="translate(110 177) scale(1.9)" fill="#191B1B" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H63V18H21V43H57V61H21V100H0Z"/><path transform="translate(68 0)" d="M40 -1C65 -1 80 16 80 47V53C80 84 65 101 40 101S0 84 0 53V47C0 16 15 -1 40 -1ZM40 17C27 17 22 28 22 47V53C22 72 27 83 40 83S58 72 58 53V47C58 28 53 17 40 17Z"/></g>
+<g transform="translate(468 177) scale(1.9)" fill="#191B1B" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H37Q72 0 72 32Q72 54 54 61L75 100H51L33 65H21V100H0ZM21 18V47H35Q50 47 50 32Q50 18 35 18Z"/><path transform="translate(79 0)" d="M0 0H29L49 67L69 0H98V100H78V36L58 100H40L20 36V100H0Z"/></g>
+<path d="M436 104 L436 452" stroke="#F34724" stroke-width="1.5"/>
+<circle cx="436" cy="272" r="12" fill="#F34724"/>
+<text x="450" y="126" fill="#F34724" font-family="Consolas, Liberation Mono, monospace" font-size="14" letter-spacing="1" text-anchor="start">A</text>
+<rect x="431" y="102" width="11" height="2" fill="#F34724"/>
+<rect x="431" y="452" width="11" height="2" fill="#F34724"/>
+<text x="110" y="407" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="14" letter-spacing="1" text-anchor="start">01</text>
+<text x="803" y="407" fill="#191B1B" font-family="Consolas, Liberation Mono, monospace" font-size="14" letter-spacing="1" text-anchor="end">THE GAP IS PART OF THE WORD</text>
+</svg>

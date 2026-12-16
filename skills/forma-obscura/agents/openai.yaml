@@ -1,0 +1,4 @@
+interface:
+  display_name: "FORMA OBSCURA · 形与暗室"
+  short_description: "Art direction for type, space, color and motion · 视觉艺术指导"
+  default_prompt: "Use $forma-obscura to find the visual idea in this brief, test the composition at its viewing size, and refine the work."

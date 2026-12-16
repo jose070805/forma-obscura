@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 565" width="900" height="565" role="img">
+<title>Afterimage · 暮色</title>
+<rect width="100%" height="100%" fill="#191B1B"/>
+<text x="36" y="44" fill="#F3EFE5" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="start">FO   /   02</text>
+<text x="864" y="44" fill="#F3EFE5" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="end">AFTERIMAGE</text>
+<path d="M36 65 L864 65" stroke="#F3EFE5" stroke-width="1"/>
+<path d="M36 495 L864 495" stroke="#F3EFE5" stroke-width="1"/>
+<text x="36" y="529" fill="#F3EFE5" font-family="Consolas, Liberation Mono, monospace" font-size="13" letter-spacing="1" text-anchor="start">FORMA OBSCURA</text>
+<text x="864" y="529" fill="#F3EFE5" font-family="Consolas, Liberation Mono, monospace" font-size="13" letter-spacing="1" text-anchor="end">STUDY    02    /    04</text>
+<rect x="36" y="106" width="165.6" height="304" fill="#122143"/>
+<rect x="201.6" y="106" width="165.6" height="304" fill="#263B66"/>
+<rect x="367.2" y="106" width="165.6" height="304" fill="#677EA0"/>
+<rect x="532.8" y="106" width="165.6" height="304" fill="#DEA67F"/>
+<rect x="698.4" y="106" width="165.6" height="304" fill="#F8EBCE"/>
+<text x="118.8" y="449" fill="#F3EFE5" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="middle">#122143</text>
+<text x="284.4" y="449" fill="#F3EFE5" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="middle">#263B66</text>
+<text x="450" y="449" fill="#F3EFE5" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="middle">#677EA0</text>
+<text x="615.5999999999999" y="449" fill="#F3EFE5" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="middle">#DEA67F</text>
+<text x="781.1999999999999" y="449" fill="#F3EFE5" font-family="Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="1" text-anchor="middle">#F8EBCE</text>
+<circle cx="450" cy="258" r="92" fill="#122143"/>
+<circle cx="450" cy="258" r="38" fill="#F8EBCE"/>
+</svg>
