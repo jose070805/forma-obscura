@@ -21,6 +21,7 @@ Use `--root` to select the folder for a single query. Otherwise the script uses 
 
 | Query | JSON array | 建议内容 |
 | --- | --- | --- |
+| -k lettering | lettering | 中文标题字与笔画练习 |
 | `-k notes` | `design_notes` | 排版、构图 |
 | `-k colors` | `colors` | 色阶与光线 |
 | `-k fonts` | `fonts` | 字样、字面关系 |

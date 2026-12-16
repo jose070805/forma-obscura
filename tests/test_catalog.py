@@ -39,12 +39,17 @@ class CatalogTests(unittest.TestCase):
 
     def test_studies(self):
         self.assertEqual(self.run_pick("--check"),
-                         dict(entries=4, checked=4, hashed=4, failed=[]))
+                         dict(entries=8, checked=4, hashed=4, failed=[]))
         for k, term, key in [("notes", "负空间", "FO01"), ("colors", "dusk", "FO02"),
                              ("fonts", "mixed type", "FO03"), ("motion", "重复", "FO04")]:
             r = self.run_pick("-k", k, term)["results"][0]
             self.assertEqual(r["id"], key)
             self.assertTrue(ET.parse(r["preview"]).getroot().tag.endswith("svg"))
+
+    def test_lettering(self):
+        result = self.run_pick("-k", "lettering", "连笔")
+        self.assertEqual(result["results"][0]["id"], "HZ02")
+        self.assertIn("走之底", result["results"][0]["suggested_use"])
 
     def test_ranking(self):
         self.assertEqual(self.run_pick("spacing", "fo04", "-n", "1")["results"][0]["id"], "FO04")

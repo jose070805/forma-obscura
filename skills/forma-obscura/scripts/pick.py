@@ -8,7 +8,7 @@ from pathlib import Path
 
 BUILTIN = Path(__file__).resolve().parents[1] / "references"
 GROUPS = {"notes": "design_notes", "colors": "colors",
-          "fonts": "fonts", "brands": "references", "motion": "motion"}
+          "fonts": "fonts", "brands": "references", "motion": "motion", "lettering": "lettering"}
 IMAGES = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".tiff", ".tif",
           ".avif", ".bmp", ".svg"}
 

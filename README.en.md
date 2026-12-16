@@ -2,13 +2,19 @@
 
 # Forma Obscura
 
-[中文](README.md) · [Download the skill](https://github.com/jose070805/forma-obscura/releases/download/v1.0.0/forma-obscura.zip) · [Read the method](skills/forma-obscura/SKILL.md)
+[中文](README.md) · [Download the skill](https://github.com/jose070805/forma-obscura/releases/download/v1.1.0/forma-obscura.zip) · [Read the method](skills/forma-obscura/SKILL.md)
 
 **What do you notice first? What do you discover a moment later?**
 
 A gap between two letters can hold a landscape. Return to the same frame with one object missing, and years may have passed.
 
 Forma Obscura is an art direction skill for Codex. It helps with editorial composition, Chinese and Latin typography, posters, title sequences, architecture boards, portfolios and web design. For critique, it links an observation to a test. For production, it asks the agent to check the actual work at its intended viewing size.
+
+## Chinese type direction · v1.1
+
+[Chinese guide and exercises](skills/forma-obscura/references/chinese-type.md) · [Doubao Work ZIP](https://github.com/jose070805/forma-obscura/releases/download/v1.1.0/forma-obscura-doubao.zip)
+
+Compare glyphs at the same visible height, refine a single stroke and proof the result. Includes four original written exercises and a Chinese lettering prompt. Font files and private collections are excluded.
 
 ## Install
 
